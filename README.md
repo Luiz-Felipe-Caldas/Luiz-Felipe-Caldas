@@ -42,12 +42,13 @@ Sou técnico em Informática e estudante de Segurança da Informação, apaixona
 - 💻 Suporte técnico e manutenção de sistemas
 - ⚙️ Desenvolvimento web e automação
 
-## 📊 Estatísticas do GitHub
+## 📂 Projetos e contribuições
 
 <div align="center">
 
-  <img height="170" alt="Estatísticas de Luiz Felipe no GitHub" src="https://github-readme-stats.vercel.app/api?username=Luiz-Felipe-Caldas&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"/>
-  <img height="170" alt="Linguagens mais utilizadas nos repositórios" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luiz-Felipe-Caldas&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
+  <a href="https://github.com/Luiz-Felipe-Caldas?tab=repositories"><strong>💻 Repositórios</strong></a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/Luiz-Felipe-Caldas?tab=overview"><strong>📈 Atividade e contribuições</strong></a>
 
 </div>
 
