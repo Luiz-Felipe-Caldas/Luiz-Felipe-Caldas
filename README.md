@@ -2,57 +2,57 @@
 
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:24283b,100:bb9af7&height=120&section=header"/>
 
-  <h1>Olá, eu sou Luiz Felipe! 🐲</h1>
+  <h1>Hi, I'm Luiz Felipe! 🐲</h1>
 
   <p>
-    <strong>Técnico em Informática • Estudante de Segurança da Informação</strong>
+    <strong>IT Technician • Information Security Student</strong>
   </p>
 
-  <img alt="Segurança da Informação" src="https://img.shields.io/badge/CYBERSECURITY-1a1b26?style=for-the-badge&logo=hackthebox&logoColor=7aa2f7"/>
-  <img alt="Infraestrutura de TI" src="https://img.shields.io/badge/IT_INFRASTRUCTURE-1a1b26?style=for-the-badge&logo=serverfault&logoColor=bb9af7"/>
-  <img alt="Suporte técnico" src="https://img.shields.io/badge/IT_SUPPORT-1a1b26?style=for-the-badge&logo=windows&logoColor=7dcfff"/>
+  <img alt="Information Security" src="https://img.shields.io/badge/CYBERSECURITY-1a1b26?style=for-the-badge&logo=hackthebox&logoColor=7aa2f7"/>
+  <img alt="IT Infrastructure" src="https://img.shields.io/badge/IT_INFRASTRUCTURE-1a1b26?style=for-the-badge&logo=serverfault&logoColor=bb9af7"/>
+  <img alt="IT Support" src="https://img.shields.io/badge/IT_SUPPORT-1a1b26?style=for-the-badge&logo=windows&logoColor=7dcfff"/>
 
 </div>
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About Me
 
-Sou técnico em Informática e estudante de Segurança da Informação, apaixonado por tecnologia e aprendizado contínuo.
+I'm an IT technician and Information Security student with a passion for technology and continuous learning.
 
-- 🎓 Formação técnica pela Escola Técnica de Brasília (ETB).
-- 🛠️ Conhecimentos em suporte técnico, manutenção de computadores e redes.
-- 🔐 Interesse em cibersegurança, infraestrutura e segurança de aplicações web.
-- 📚 Em constante evolução, explorando novas tecnologias e desenvolvendo projetos práticos.
+- 🎓 Technical diploma from the Brasília Technical School (ETB).
+- 🛠️ Knowledge of IT support, computer maintenance, and networking.
+- 🔐 Interested in cybersecurity, IT infrastructure, and web application security.
+- 📚 Always learning, exploring new technologies, and building hands-on projects.
 
-## ⚡ Tecnologias e conhecimentos
+## ⚡ Technologies & Skills
 
 <div align="center">
 
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-1a1b26?style=for-the-badge&logo=html5&logoColor=E34F26"/>
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1a1b26?style=for-the-badge&logo=css&logoColor=7aa2f7"/>
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1a1b26?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-  <img alt="MySQL básico" src="https://img.shields.io/badge/MySQL_(b%C3%A1sico)-1a1b26?style=for-the-badge&logo=mysql&logoColor=7dcfff"/>
+  <img alt="MySQL (Basic)" src="https://img.shields.io/badge/MySQL_(Basic)-1a1b26?style=for-the-badge&logo=mysql&logoColor=7dcfff"/>
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
 
-## 🎯 Áreas de interesse
+## 🎯 Areas of Interest
 
-- 🛡️ Segurança da Informação e segurança web
-- 🌐 Redes de computadores e infraestrutura
-- 💻 Suporte técnico e manutenção de sistemas
-- ⚙️ Desenvolvimento web e automação
+- 🛡️ Information security and web security
+- 🌐 Computer networking and IT infrastructure
+- 💻 IT support and system maintenance
+- ⚙️ Web development and automation
 
-## 📂 Projetos e contribuições
+## 📂 Projects & Contributions
 
 <div align="center">
 
-  <a href="https://github.com/Luiz-Felipe-Caldas?tab=repositories"><strong>💻 Repositórios</strong></a>
+  <a href="https://github.com/Luiz-Felipe-Caldas?tab=repositories"><strong>💻 Repositories</strong></a>
   &nbsp; • &nbsp;
-  <a href="https://github.com/Luiz-Felipe-Caldas?tab=overview"><strong>📈 Atividade e contribuições</strong></a>
+  <a href="https://github.com/Luiz-Felipe-Caldas?tab=overview"><strong>📈 Activity & Contributions</strong></a>
 
 </div>
 
-## 🤝 Vamos nos conectar?
+## 🤝 Let's Connect!
 
 <div align="center">
 
@@ -66,7 +66,7 @@ Sou técnico em Informática e estudante de Segurança da Informação, apaixona
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 
-  <p><em>Aprender. Construir. Proteger. Evoluir.</em></p>
+  <p><em>Learn. Build. Protect. Evolve.</em></p>
 
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:24283b,100:bb9af7&height=100&section=footer"/>
 
